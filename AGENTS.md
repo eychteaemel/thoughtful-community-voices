@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Keep the CESC assessment questions and pure scoring/summary helpers in `src/lib/cesc-exam.ts`, separate from the page, so exam rules can be tested independently.
